@@ -1,5 +1,5 @@
 Welcome to the VECtorsToolkit wiki-pages!
 
-+ What
-+ Why
-+ How
++ [What](https://github.com/SebastianoF/VECtorsToolkit/wiki/What)
++ [Why](https://github.com/SebastianoF/VECtorsToolkit/wiki/Why)
++ [How](https://github.com/SebastianoF/VECtorsToolkit/wiki/How)
