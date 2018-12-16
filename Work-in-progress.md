@@ -1,1 +1,1 @@
-Work in progress is a work in progress
+See the `todo.txt` or `todo.md` file in the root folder and several TODOs disseminated along the project.
