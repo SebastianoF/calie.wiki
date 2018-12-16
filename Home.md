@@ -4,4 +4,4 @@ Welcome to the VECtorsToolkit wiki-pages!
 + [Why](https://github.com/SebastianoF/VECtorsToolkit/wiki/Why)
 + [How](https://github.com/SebastianoF/VECtorsToolkit/wiki/How)
 
-+ [Work in progress](https://github.com/SebastianoF/VECtorsToolkit/wiki/Work-in-progress)
++ [WIP](https://github.com/SebastianoF/VECtorsToolkit/wiki/Work-in-progress)
