@@ -2,4 +2,4 @@
 + They are widely employed in several [other domains of science](https://en.wikipedia.org/wiki/Vector_field). 
 + When a vector field is the tangent vector field of a flow of diffeomorphisms, its integration (Lie exponential) provides the transformation [generating the tangent vector field by differentiation](https://en.wikipedia.org/wiki/Autonomous_system_(mathematics)).
 + In diffeomorphic image registration the tangent vector field parametrises the transformation given by the flow of diffeomorphisms [constituting the actual transformation between anatomies](https://en.wikipedia.org/wiki/Computational_anatomy).
-+ Faster and more accurate numerical integration of vector fields means faster and more accurate diffeomorhpic registration algorithms.
++ Faster and more accurate vector fields numerical integration methods mean faster and more accurate diffeomorhpic registration algorithms.
