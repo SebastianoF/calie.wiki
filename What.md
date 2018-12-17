@@ -3,7 +3,7 @@ of a mapping from R^d x [0,T] -> R^d, sampled on a regular grid (omega). If t=0 
 
 + A vf, can have specific meaning according to how it is employed. The implementation reflects the generalisability of the mathematical concept: a vf is implemented as a numpy array passing a sanity test that checks its dimension.
 
-+ A vector field represent an SVF properly, and a Flow improperly. In this second case in fact provides only the staring and ending point of the flow, regardless its integral curve or path.
++ A vector field represents an SVF properly, and a Flow improperly. In this second case in fact provides only the staring and ending point of the flow, regardless its integral curve or path.
 Each can be expressed in two coordinate system:
    + Eulerian coordinates (whose identity has the coordinates of the pixel at each pixel)
    + Lagrangian coordinates (whose identity is represented by a matrix everywhere zero)
