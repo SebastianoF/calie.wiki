@@ -8,7 +8,7 @@ Each can be expressed in two coordinate system:
    + Eulerian coordinates (whose identity has the coordinates of the pixel at each pixel)
    + Lagrangian coordinates (whose identity is represented by a matrix everywhere zero)
 
-+ The **deformation** (vector field in Eulerian coordinates and Flow) and **displacement** (vector field in Lagrangian coordinates but also svf) nomenclatures from medical imaging are not used anywhere else. 
++ The **deformation** (vector field in Eulerian coordinates and/or Flow) and **displacement** (vector field in Lagrangian coordinates and/or svf) nomenclatures from medical imaging are NOT employed here. 
 + The proposed naming convention is closer to original hydrodynamics papers.
 + An SVF can be composed with a flow, and this is the second member of the stationary ODE.
 + A flow can be composed with an image (or scalar field) and the result is the warped image.
