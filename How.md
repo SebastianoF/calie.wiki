@@ -1,6 +1,6 @@
 + This is a *static documentation*.
 + Keeping active references documenting **how-to** for research code will inevitably produce out-of-date information, as the code changes quickly.
-+ Static documentation explains **what** and **why**, so the code will be free to grow and change with no unnecessarily pain. 
++ Static documentation explains **what** and **why**, so the code will be free to grow and change without extra pain. 
 + Static documentation code developer is free of renaming functions and changing their structure, while keeping the user free from out-of-date documentation induced frustration.
 + **How-to** is embedded in the code, and can be accessed with the usual self completion and the `?` in an Ipython session.
   + start an Ipython session
