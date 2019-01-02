@@ -1,4 +1,4 @@
-+ This is a *static documentation*.
++ This is a static or *immutable documentation*.
 + Keeping active references documenting **how-to** for research code will inevitably produce out-of-date information, as the code changes quickly.
 + Static documentation explains **what** and **why**, so the code will be free to grow and change without extra pain. 
 + Static documentation code developer is free of renaming functions and changing their structure, while keeping the user free from out-of-date documentation induced frustration.
