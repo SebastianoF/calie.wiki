@@ -8,4 +8,4 @@
   + `vect.  # complete with tab`
   + `vect.<what are you curious of>?  # to have curiosity satisfied`
 + Consider `benchmarking` or `playgrounds` folders as possible initial examples.
-+ Underpinning mathematics is as well independent from this documentation and the research code. You can find a work in progress related to the math under [docs](https://github.com/SebastianoF/VECtorsToolkit/tree/master/docs) folder.
++ Underpinning mathematics is as well independent from this documentation and the research code. You can find a work in progress (more in progress than work) related to the math under [docs](https://github.com/SebastianoF/VECtorsToolkit/tree/master/docs) folder.
