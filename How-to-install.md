@@ -1,4 +1,4 @@
-+ Research code, it can not be installed via pypi.org.
++ Research code, not to be installed via pypi.org.
 
 + Install [NiftyReg](https://github.com/KCL-BMEIS/niftyreg) (to reproduce advanced benchmarking)
 
