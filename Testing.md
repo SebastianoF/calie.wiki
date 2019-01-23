@@ -1,3 +1,5 @@
++ No Continuous integration (yet).
+
 + Install the testing libraries
 ```
 pip install pytest-cov
