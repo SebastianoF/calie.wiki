@@ -1,4 +1,4 @@
-Welcome to the VECtorsToolkit wiki-pages!
+Welcome to the calie wiki-pages!
 
 + [What](https://github.com/SebastianoF/VECtorsToolkit/wiki/What)
 + [Why](https://github.com/SebastianoF/VECtorsToolkit/wiki/Why)
