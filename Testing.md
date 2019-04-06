@@ -12,7 +12,7 @@ pip install coverage-badge
 pytest
 ```
 
-+ Run the test and generate the coverage report and update the:
++ Run the test and generate the coverage report and update the badge:
 ```
 pytest --cov --cov-report html
 coverage html
