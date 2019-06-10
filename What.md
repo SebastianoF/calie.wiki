@@ -1,3 +1,5 @@
+What is this all about:
+
 + A vector field (vf) is here defined as a 5-dimensional numpy array (x, y, z, t, d) providing a discrete representation 
 of a mapping from R^d x [0,T] -> R^d, sampled on a regular grid (omega). If t=0 then the vector field is stationary (SVF) otherwise is time varying (TVVF).  
 
