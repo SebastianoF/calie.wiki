@@ -1,6 +1,3 @@
-.. role:: raw-math(raw)
-    :format: latex html
-
 **What** is a static documentation explaining the concepts behind the
 code.
 
@@ -14,13 +11,11 @@ If the phase space is the position of a fluid in a rectangular region on the 3d 
 The nature of a diffeomorphisms can be better explored with a dual structure, its tangent vector field.
 The relationship between a diffeomorphism and its vector field is defined by an Ordinary Differential Equation:
 
-.. latex::
+```tex
+\frac{\text{d}\varphi^t(x)}{\text{d}t}\bigg\rvert_{t=\tau} = \mathbf{v}(\varphi^{\tau}(x))
+```
 
-  \begin{equation}
-    x<\pi
-  \end{equation}
-
-Where ...
+Where $\varphi^t(x)$ is the flow of diffeomorphisms of a particle at the position x (the place where the particle has to be found after t seconds), $\mathbf{v}$ is the tangent vector field, and restructured files does not support LaTeX.
 
 Thanks to Cauchy (or Picard-Lindeloff) theorem, ensuring the existence and uniqueness of a solution of the above equation, there is a bijective correspondence between a diffeomorphism and its tangent vector field.
 
