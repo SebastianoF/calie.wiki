@@ -59,4 +59,6 @@ providing a discrete representation of a
 - In the code, SVF and Flows are always represented in Lagrangian
   coordinates, to reduce numerical errors.
 - VF can be **composed** within each others:
-    - An SVF can be compose
+    - An SVF can be composed with a flow, and this is the second member of the stationary ODE governing the dynamics.
+    - A flow can be composed with an image (or scalar field) and the result is the warped image.
+- A conversion from Lagrangian to Eulerian system is applied only when there is the need of applying a composition.
