@@ -34,7 +34,7 @@ In the code:
 ![img](http://latex.codecogs.com/svg.latex?(x,y,z,t,d))
 providing a discrete representation of a
   mapping from 
-![img](http://latex.codecogs.com/svg.latex?\mathbf{R}^d\times\[0,T\]\rightarrow\mathbf{R}^d)
+![img](http://latex.codecogs.com/svg.latex?\mathbb{R}^d\times\[0,T\]\rightarrow\mathbb{R}^d)
 , sampled on a regular grid
   (omega). If t=0 then the vector field is stationary (SVF) otherwise
   is time varying (TVVF).
