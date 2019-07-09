@@ -14,8 +14,8 @@ volumorphisms, for volume preserving diffeomorphisms).
 
 The nature of a diffeomorphisms can be better explored with a dual
 structure, its tangent vector field. The relationship between a
-diffeomorphism and its vector field is defined by an Ordinary
-Differential Equation:
+diffeomorphism and its vector field is defined by an ordinary
+differential equation:
 
 ![img](http://latex.codecogs.com/svg.latex?\frac{\text{d}\varphi^t(x)}{\text{d}t}\bigg\rvert_{t=\tau}=\mathbf{v}(\varphi^{\tau}(x))) 
 
