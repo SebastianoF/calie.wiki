@@ -1,0 +1,56 @@
+**What** is a static documentation explaining the concepts behind the
+code.
+
+Every possible state of a system, the *phase space*, provides a formal
+definition of the domain and image of a set of functions transitioning
+the system from one state to another. How the particles are defined
+
+-  A **vector field** (VF) is here defined as a 5-dimensional numpy
+   array (x, y, z, t, d) providing a discrete representation of a
+   mapping from R^d x [0,T] -> R^d, sampled on a regular grid (omega).
+   If t=0 then the vector field is stationary (SVF) otherwise is time
+   varying (TVVF).
+
+-  A VF can have specific meaning according to how it is employed. The
+   implementation reflects the generalisability of the mathematical
+   concept. In the code a VF is implemented as a **numpy array** passing
+   a sanity test that checks its dimension.
+
+-  A vector field represents an **tangent vector field** (or SVF)
+   *properly*, and its **integral curves** (or Flow) *improperly*. In
+   this second case in fact provides only the staring and ending point
+   of the flow, regardless its integral curve or path.
+
+-  Any VF can be expressed in two coordinate system:
+
+   -  **Eulerian** coordinates (whose identity has the coordinates of
+      the pixel at each pixel)
+   -  **Lagrangian** coordinates (whose identity is represented by a
+      matrix everywhere zero)
+
+-  The **deformation** (vector field in Eulerian coordinates and/or
+   Flow) and **displacement** (vector field in Lagrangian coordinates
+   and/or svf) nomenclatures from medical imaging are **NOT** employed
+   here. This helps keeping the proposed naming convention closer to the
+   original hydrodynamics papers.
+
+-  In the code, SVF and Flows are always represented in Lagrangian
+   coordinates, to reduce numerical errors.
+
+-  VF can be **composed** within each others:
+
+   -  An SVF can be composed with a flow, and this is the second member
+      of the stationary ODE governing the dynamics.
+   -  A flow can be composed with an image (or scalar field) and the
+      result is the warped image.
+
+-  A **conversion** from Lagrangian to Eulerian system is applied only
+   when there is the need of applying a composition.
+
+Bibliography
+^^^^^^^^^^^^
+
+-  Vladimir Arnold *Ordinary differential equations* translated by
+   Richard A. Silvermann, MIT press
+-  Frank Hoppensteadt *Analysis and simulation of chaotic systems*
+   Second edition, Springer
