@@ -17,11 +17,7 @@ structure, its tangent vector field. The relationship between a
 diffeomorphism and its vector field is defined by an Ordinary
 Differential Equation:
 
-![img](http://latex.codecogs.com/svg.latex?\frac{\text{d}\varphi^t(x)}{\text{d}t}\bigg\rvert_{t=\tau} =
-\mathbf{v}(\varphi^{\tau}(x))) 
-
-
-![img](https://latex.codecogs.com/gif.latex?%5Cmathcal%7BW%7D%28A%2Cf%29%20%3D%20%28T%2C%5Cbar%7Bf%7D%29)
+![img](http://latex.codecogs.com/svg.latex?\frac{\text{d}\varphi^t(x)}{\text{d}t}\bigg\rvert_{t=\tau}=\mathbf{v}(\varphi^{\tau}(x))) 
 
 Where ![img](http://latex.codecogs.com/svg.latex?\varphi^t(x)) is the flow of diffeomorphisms of a particle at the
 position x (the place where the particle has to be found after t
