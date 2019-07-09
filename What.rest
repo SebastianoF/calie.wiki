@@ -12,12 +12,13 @@ The nature of a diffeomorphisms can be better explored with a dual structure, it
 The relationship between a diffeomorphism and its vector field is defined by an Ordinary Differential Equation:
 
 .. math::
-    \[ \frac{1}{\Bigl(\sqrt{\phi \sqrt{5}}-\phi\Bigr) e^{\frac25 \pi}} =
-    1+\frac{e^{-2\pi}} {1+\frac{e^{-4\pi}} {1+\frac{e^{-6\pi}}
-    {1+\frac{e^{-8\pi}} {1+\ldots} } } } \]
+\[ \frac{1}{\Bigl(\sqrt{\phi \sqrt{5}}-\phi\Bigr) e^{\frac25 \pi}} =
+1+\frac{e^{-2\pi}} {1+\frac{e^{-4\pi}} {1+\frac{e^{-6\pi}}
+{1+\frac{e^{-8\pi}} {1+\ldots} } } } \]
 
+Where ...
 
-Thanks to Cauchy (or Picard-Lindeloff) theorem, there is a bijective correspondence between a diffeomorphism and its tangent vector field
+Thanks to Cauchy (or Picard-Lindeloff) theorem, ensuring the existence and uniqueness of a solution of the above equation, there is a bijective correspondence between a diffeomorphism and its tangent vector field.
 
 Test equation:
 
