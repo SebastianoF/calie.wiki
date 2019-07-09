@@ -6,6 +6,6 @@
   + `import VECtorsToolkit as vect`
   + `vect.  # complete with tab`
   + `vect.<what are you curious of>?  # to have curiosity satisfied`
-+ Thanks to this practice, code developers are free of renaming functions and changing their structure, while keeping the user free from out-of-date documentation induced frustration.
++ Thanks to the static documentation practice, code developers are free of renaming functions and changing their structure, while keeping the user free from out-of-date documentation induced frustration.
 + For a quickstart, please consider `benchmarking` or `playgrounds` folders as possible initial examples.
 + Underpinning mathematics is as well independent from the code and its documentation. Please find a work in progress (more in progress than work) related to the math under [docs](https://github.com/SebastianoF/VECtorsToolkit/tree/master/docs) folder.
