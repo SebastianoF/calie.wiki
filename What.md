@@ -1,4 +1,4 @@
-**What** is a static documentation explaining the concepts behind the
+The **What** page provides a static documentation defining the main concepts behind the
 code.
 
 Every possible state of a system, the *phase space*, provides a formal
