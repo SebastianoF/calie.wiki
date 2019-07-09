@@ -19,9 +19,7 @@ Where $\varphi^t(x)$ is the flow of diffeomorphisms of a particle at the positio
 
 Thanks to Cauchy (or Picard-Lindeloff) theorem, ensuring the existence and uniqueness of a solution of the above equation, there is a bijective correspondence between a diffeomorphism and its tangent vector field.
 
-Test equation:
-
-The 
+In the code:
 
 -  A **vector field** (VF) is here defined as a 5-dimensional numpy
    array (x, y, z, t, d) providing a discrete representation of a
