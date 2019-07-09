@@ -2,8 +2,26 @@
 code.
 
 Every possible state of a system, the *phase space*, provides a formal
-definition of the domain and image of a set of functions transitioning
-the system from one state to another. How the particles are defined
+definition of the domain and image of a set of bijective functions transitioning
+the system from one state to another. The nature of the transition functions imposes
+also a constraints on the possible transitions of the phase space.
+
+If the phase space is the position of a fluid in a rectangular region on the 3d space, then the transition functions modelling the position of the particles can be given by group of diffeomorphisms (or volumorphisms, for volume preserving diffeomorphisms).
+
+The nature of a diffeomorphisms can be better explored with a dual structure, its tangent vector field.
+The relationship between a diffeomorphism and its vector field is defined by an Ordinary Differential Equation:
+
+.. math::
+    \[ \frac{1}{\Bigl(\sqrt{\phi \sqrt{5}}-\phi\Bigr) e^{\frac25 \pi}} =
+    1+\frac{e^{-2\pi}} {1+\frac{e^{-4\pi}} {1+\frac{e^{-6\pi}}
+    {1+\frac{e^{-8\pi}} {1+\ldots} } } } \]
+
+
+Thanks to Cauchy (or Picard-Lindeloff) theorem, there is a bijective correspondence between a diffeomorphism and its tangent vector field
+
+Test equation:
+
+The 
 
 -  A **vector field** (VF) is here defined as a 5-dimensional numpy
    array (x, y, z, t, d) providing a discrete representation of a
