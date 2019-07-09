@@ -30,8 +30,12 @@ correspondence between a diffeomorphism and its tangent vector field.
 In the code:
 
 - A **vector field** (VF) is here defined as a 5-dimensional numpy
-  array (x, y, z, t, d) providing a discrete representation of a
-  mapping from R^d x \[0,T\] -\> R^d, sampled on a regular grid
+  array 
+![img](http://latex.codecogs.com/svg.latex?(x,y,z,t,d))
+providing a discrete representation of a
+  mapping from 
+![img](http://latex.codecogs.com/svg.latex?\mathbf{R}^d\times\[0,T\]\rightarrow\mathbf{R}^d)
+, sampled on a regular grid
   (omega). If t=0 then the vector field is stationary (SVF) otherwise
   is time varying (TVVF).
 - A VF can have specific meaning according to how it is employed. The
