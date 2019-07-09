@@ -62,3 +62,9 @@ providing a discrete representation of a
     - An SVF can be composed with a flow, and this is the second member of the stationary ODE governing the dynamics.
     - A flow can be composed with an image (or scalar field) and the result is the warped image.
 - A conversion from Lagrangian to Eulerian system is applied only when there is the need of applying a composition.
+
+#### Bibliography
+
+- Vladimir Arnold Ordinary differential equations translated by Richard A. Silvermann, MIT press
+- Frank Hoppensteadt Analysis and simulation of chaotic systems Second edition, Springer
+
