@@ -21,7 +21,7 @@ Differential Equation:
 
 Where ![img](http://latex.codecogs.com/svg.latex?\varphi^t(x)) is the flow of diffeomorphisms of a particle at the
 position x (the place where the particle has to be found after t
-seconds), ![img](http://latex.codecogs.com/svg.latex?mathbf{v}) is the tangent vector field, and markdown does not support LaTeX.
+seconds) and ![img](http://latex.codecogs.com/svg.latex?\mathbf{v}) is the tangent vector field.
 
 Thanks to Cauchy (or Picard-Lindeloff) theorem, ensuring the existence
 and uniqueness of a solution of the above equation, there is a bijective
