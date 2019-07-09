@@ -20,10 +20,9 @@ Differential Equation:
 ![img](http://latex.codecogs.com/svg.latex?\frac{\text{d}\varphi^t(x)}{\text{d}t}\bigg\rvert_{t=\tau} =
 \mathbf{v}(\varphi^{\tau}(x))) 
 
-Where ![img](http://latex.codecogs.com/svg.latex?arphi^t(x)) is the flow of diffeomorphisms of a particle at the
+Where ![img](http://latex.codecogs.com/svg.latex?\varphi^t(x)) is the flow of diffeomorphisms of a particle at the
 position x (the place where the particle has to be found after t
-seconds), ![img](http://latex.codecogs.com/svg.latex?mathbf{v}) is the tangent vector field, and restructured
-files does not support LaTeX.
+seconds), ![img](http://latex.codecogs.com/svg.latex?mathbf{v}) is the tangent vector field, and markdown does not support LaTeX.
 
 Thanks to Cauchy (or Picard-Lindeloff) theorem, ensuring the existence
 and uniqueness of a solution of the above equation, there is a bijective
