@@ -65,6 +65,6 @@ providing a discrete representation of a
 
 #### Bibliography
 
-- Vladimir Arnold Ordinary differential equations translated by Richard A. Silvermann, MIT press
-- Frank Hoppensteadt Analysis and simulation of chaotic systems Second edition, Springer
+- Vladimir Arnold *Ordinary differential equations* translated by Richard A. Silvermann, MIT press.
+- Frank Hoppensteadt *Analysis and simulation of chaotic systems* Second edition, Springer.
 
