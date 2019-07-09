@@ -1,4 +1,4 @@
-+ Keeping active references documenting **how-to** for research code will inevitably produce out-of-date information, as the code changes quickly.
++ Keeping active references documenting **how-to** for research code will inevitably produce out-of-date information, as the code needs to change quickly.
 + Therefore, this is is a *static* or *immutable* documentation.
 + A static documentation explains **what** and **why**, so the code will be free to grow and change without extra pain.
 + **How-to** is embedded in the code, and can be accessed with the usual self completion and the `?` in an Ipython session.
