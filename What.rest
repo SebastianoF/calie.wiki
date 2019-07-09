@@ -11,9 +11,7 @@ If the phase space is the position of a fluid in a rectangular region on the 3d 
 The nature of a diffeomorphisms can be better explored with a dual structure, its tangent vector field.
 The relationship between a diffeomorphism and its vector field is defined by an Ordinary Differential Equation:
 
-.. math::
-
-   \frac{ \sum_{t=0}^{N}f(t,k) }{N}
+.. math:: `\frac{ \sum_{t=0}^{N}f(t,k) }{N}`
 
 Where ...
 
